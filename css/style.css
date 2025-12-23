@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #4f46e5;
+    --secondary-color: #22c55e;
+    --danger-color: #ef4444;
+    --background-color: #f9fafb;
+    --card-bg: #ffffff;
+    --text-color: #1f2933;
+    --muted-text: #6b7280;
+    --border-color: #e5e7eb;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+
+/* Header */
+header.header {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    text-align: center;
+    padding: 32px 16px;
+}
+
+header.header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header.header p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* Theme Toggle */
+#themeToggle {
+    margin-top: 16px;
+    padding: 7.2px 12px;
+    font-size: 13.6px;
+    border-radius: 6px;
+    border: none;
+    background-color: #ffffff;
+    color: var(--primary-color);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#themeToggle:hover {
+    background-color: #e0e7ff;
+}
+
+/* Main */
+main.container {
+    max-width: 600px;
+    margin: 32px auto;
+    padding: 0 1rem;
+}
+
+
+/* Sections */
+section {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    font-size: 17.6px;
+    margin-bottom: 12px;
+    color: var(--text-color);
+}
+
+/* Task Input Form */
+.task-input-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task-input-section label {
+    font-weight: 600;
+}
+
+.task-input-section input {
+    padding: 10.4px;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    font-size: 15.2px;
+}
+
+.task-input-section input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.task-input-section button {
+    padding: 9.6px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-size: 15.2px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.task-input-section button:hover {
+    background-color: #4338ca;
+}
+
+
+/* Filters Navigation */
+nav.task-filters {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+nav.task-filters button {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    background-color: #ffffff;
+    cursor: pointer;
+    font-size: 14.4px;
+    transition: all 0.2s ease;
+}
+
+nav.task-filters button:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border-color: var(--primary-color);
+}
+
+nav.task-filters button.active-filter {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border-color: var(--primary-color);
+}
+
+
+/* Task List */
+.task-list-section ul {
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.task-item:last-child {
+    border-bottom: none;
+}
+
+.task-item input[type="checkbox"] {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.task-text {
+    flex: 1;
+    font-size: 15.2px;
+}
+
+.task-item.dragging {
+    opacity: 0.5;
+    border: 2px dashed var(--primary-color);
+}
+
+.task-item button {
+    background-color: transparent;
+    border: none;
+    color: var(--danger-color);
+    cursor: pointer;
+    font-size: 13.6px;
+    transition: opacity 0.2s ease;
+}
+
+.task-item button:hover {
+    opacity: 0.7;
+}
+
+/* Completed Task */
+.task-item.completed .task-text {
+    text-decoration: line-through;
+    color: var(--muted-text);
+}
+
+/* Task Statistics */
+.task-stats {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.4px;
+}
+
+.task-stats p {
+    color: var(--muted-text);
+}
+
+.task-stats strong {
+    color: var(--text-color);
+}
+
+/* Footer */
+footer.footer {
+    text-align: center;
+    padding: 16px;
+    font-size: 13.6px;
+    color: var(--muted-text);
+}
+
+
+@media (max-width: 480px) {
+    nav.task-filters {
+        flex-direction: column;
+    }
+
+    .task-stats {
+        flex-direction: column;
+        gap: 4.8px;
+    }
+}

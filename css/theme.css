@@ -1,0 +1,102 @@
+body.dark-theme {
+    --primary-color: #6366f1;
+    --secondary-color: #22c55e;
+    --danger-color: #f87171;
+
+    --background-color: #0f172a;
+    --card-bg: #1e293b;
+    --text-color: #e5e7eb;
+    --muted-text: #94a3b8;
+    --border-color: #334155;
+}
+
+body.dark-theme {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+/* Header */
+body.dark-theme header.header {
+    background-color: #1e293b;
+}
+
+/* Theme Toggle */
+body.dark-theme #themeToggle {
+    background-color: #0f172a;
+    color: var(--primary-color);
+    border: 1px solid var(--border-color);
+}
+
+/* Sections */
+body.dark-theme section {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+/* Inputs */
+body.dark-theme input {
+    background-color: #0f172a;
+    color: var(--text-color);
+    border-color: var(--border-color);
+}
+
+body.dark-theme input::placeholder {
+    color: var(--muted-text);
+}
+
+/* Buttons */
+body.dark-theme button {
+    color: var(--text-color);
+}
+
+/* Filter Buttons */
+body.dark-theme nav.task-filters button {
+    background-color: #0f172a;
+    border-color: var(--border-color);
+}
+
+body.dark-theme nav.task-filters button.active-filter {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border-color: var(--primary-color);
+}
+
+body.dark-theme nav.task-filters button:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+/* Task Items */
+body.dark-theme .task-item {
+    border-bottom-color: var(--border-color);
+}
+
+body.dark-theme .task-item.dragging {
+    opacity: 0.5;
+    border: 2px dashed var(--secondary-color);
+}
+
+body.dark-theme .task-item.completed .task-text {
+    color: var(--muted-text);
+}
+
+/* Delete Button */
+body.dark-theme .task-item button {
+    color: var(--danger-color);
+}
+
+/* Footer */
+body.dark-theme footer.footer {
+    color: var(--muted-text);
+}
+
+
+body,
+header,
+section,
+input,
+button {
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease;
+}
